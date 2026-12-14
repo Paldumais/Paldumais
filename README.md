@@ -1,14 +1,33 @@
-# Hi there, I'm Paldumais! 👋
+![Paldumais in a pixel-art terminal above a forest at sunset](./assets/terminal-sunset.svg)
 
-![GitHub followers](https://img.shields.io/github/followers/Paldumais?style=social)
-![GitHub stars](https://img.shields.io/github/stars/Paldumais?style=social)
+# Salut, I’m P-A 👋
 
-### About Me
+I work in IT support in Québec. I speak French, English, and “it was working yesterday.”
 
-I have a passion for technology, coding, and testing. I enjoy exploring new tech trends and improving my skills through various projects.
+On my own time, I write Python and JavaScript, make browser games, and try to figure out why my laptop wakes up from sleep before its Wi-Fi does.
 
-- 🌱 I’m currently learning more about software development and honing my coding skills.
-- 💻 I love working on tech projects, especially those that involve testing and experimenting with new technologies.
-- ⚙️ My tech stack includes Python, JavaScript, and more.
-- 🎮 In my free time, I enjoy gaming and exploring new software tools.
-- 📫 How to reach me: [Email](mailto:pa.techvision@gmail.com) | [LinkedIn](https://www.linkedin.com/in/paldumais/) | [Twitter](https://x.com/paldumais)
+## Pick a side quest
+
+🥁 **[Make a beat](https://terminal.pald.me/codebeat/)** · [CodeBeat source](https://github.com/Paldumais/codebeat)  
+Hit play and tap a few pads. If you hit the wrong one, do it again every four bars. Now it’s jazz.
+
+🐦 **[Play Impossible Bird](https://terminal.pald.me/impossible-bird-game/)** · [Game source](https://github.com/Paldumais/impossible-bird-game)  
+Press Space to flap. Thread the crystal gates. Find out how fast “one more try” turns into a scheduling conflict.
+
+🐧 **[Troubleshoot Omarchy](https://github.com/Paldumais/omarchy-linux-troubleshooter)**  
+Give your coding agent a way to check logs, test a reversible fix, and draft a bug report. This one’s for the Wi-Fi.
+
+<details>
+<summary><strong>🎫 View my most embarrassing support ticket</strong></summary>
+
+> **User** — I haven’t changed anything.  
+> **Technician** — Can I see your shell history?  
+> **User** — I’d like to close this ticket.
+
+I was both people.
+
+</details>
+
+---
+
+**On jase?** &nbsp; [LinkedIn](https://www.linkedin.com/in/paldumais/) · [X](https://x.com/paldumais) · [More projects](https://github.com/Paldumais?tab=repositories)
